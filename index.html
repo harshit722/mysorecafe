@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#203b2e">
+<meta name="description" content="Mysore Cafe — Authentic Karnataka Comfort Food, Served Fresh Every Time.">
+<title>Mysore Cafe | Authentic Karnataka Comfort Food</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--green:#203b2e;--deep:#172d23;--cream:#f7f3e9;--ivory:#fffdf7;--gold:#b69b70;--brown:#6b4935;--text:#292a24;--muted:#77766d;--line:#e8e0d1}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{background:var(--ivory);color:var(--text);font-family:"DM Sans",sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}.container{width:min(1160px,90%);margin:auto}
+img{width:100%;display:block;object-fit:cover}
+.announcement{background:var(--green);color:#f8f3e8;text-align:center;padding:9px;font-size:10px;letter-spacing:2px;text-transform:uppercase}
+header{position:sticky;top:0;z-index:10;background:rgba(255,253,247,.97);border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}
+.nav{min-height:82px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{font-family:"Playfair Display",serif;font-size:27px;color:var(--green);font-weight:600;line-height:1}
+.logo small{display:block;font-family:"DM Sans",sans-serif;font-size:9px;letter-spacing:4px;color:var(--gold);text-align:center;margin-top:7px}
+.nav-links{display:flex;gap:30px;font-size:13px}.nav-links a:hover{color:var(--gold)}
+.button{display:inline-flex;align-items:center;justify-content:center;background:var(--green);color:white;padding:14px 24px;font-size:11px;letter-spacing:1px;text-transform:uppercase;border:1px solid var(--green);transition:.25s}
+.button:hover{background:var(--gold);border-color:var(--gold)}
+.hero{min-height:680px;display:grid;grid-template-columns:48% 52%;background:var(--cream)}
+.hero-copy{display:flex;flex-direction:column;justify-content:center;padding:80px max(7%,calc((100vw - 1160px)/2));padding-right:8%}
+.eyebrow{color:var(--gold);letter-spacing:3px;text-transform:uppercase;font-size:10px;font-weight:700;margin-bottom:22px}
+h1,h2,h3{font-family:"Playfair Display",serif;font-weight:500}
+h1{font-size:clamp(48px,5.5vw,76px);line-height:1.08;color:var(--green);margin-bottom:25px}h1 em{color:var(--brown);font-weight:400}
+.hero-copy p{max-width:420px;color:var(--muted);font-size:14px;line-height:1.9;margin-bottom:32px}
+.hero-buttons{display:flex;align-items:center;gap:25px;flex-wrap:wrap}
+.text-link{color:var(--green);font-size:12px;border-bottom:1px solid var(--gold);padding-bottom:5px}
+.hero-image{min-height:680px;position:relative;overflow:hidden}.hero-image img{height:100%;position:absolute;inset:0}
+.hero-image:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.05),transparent 50%,rgba(0,0,0,.12))}
+.hero-note{position:absolute;z-index:2;bottom:30px;right:30px;background:var(--ivory);padding:17px 22px;color:var(--green);font-family:"Playfair Display",serif;font-size:17px}
+.intro{padding:105px 0;text-align:center}.intro h2{font-size:clamp(34px,4vw,52px);color:var(--green);max-width:750px;margin:auto;line-height:1.2}
+.intro p{color:var(--muted);max-width:650px;margin:auto;font-size:14px;line-height:1.9}.divider{width:55px;height:1px;background:var(--gold);margin:25px auto}
+.menu-section{background:var(--cream);padding:100px 0}.section-heading{text-align:center;margin-bottom:52px}
+.section-heading h2{color:var(--green);font-size:clamp(36px,4vw,52px);margin-bottom:12px}.section-heading p{color:var(--muted);font-size:14px}
+.menu-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}.menu-card{background:var(--ivory);overflow:hidden}
+.menu-image{overflow:hidden}.menu-card img{height:245px;transition:transform .5s}.menu-card:hover img{transform:scale(1.04)}
+.menu-info{padding:22px 20px 25px}.menu-info h3{color:var(--green);font-size:22px;margin-bottom:8px}
+.menu-info p{font-size:12px;color:var(--muted);line-height:1.7}
+.ritual{display:grid;grid-template-columns:1fr 1fr;min-height:570px;background:var(--green);color:white}
+.ritual-image{min-height:570px}.ritual-image img{height:100%}
+.ritual-copy{padding:90px 12%;display:flex;flex-direction:column;justify-content:center}
+.ritual-copy .eyebrow{color:#d2b98e}.ritual-copy h2{font-size:clamp(38px,4vw,55px);line-height:1.15;margin-bottom:23px}
+.ritual-copy p{color:#d9dfd8;font-size:14px;line-height:1.9;margin-bottom:30px}
+.ritual-copy .button{align-self:flex-start;background:transparent;border-color:var(--gold)}.ritual-copy .button:hover{background:var(--gold)}
+.values{padding:100px 0}.values-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:50px;text-align:center}
+.value-icon{width:50px;height:50px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-size:20px;margin:0 auto 20px}
+.value h3{font-size:24px;color:var(--green);margin-bottom:10px}.value p{font-size:13px;color:var(--muted);line-height:1.8}
+.visit{background:var(--cream);padding:90px 0;text-align:center}.visit h2{font-size:clamp(36px,4vw,50px);color:var(--green);margin-bottom:15px}
+.visit p{color:var(--muted);font-size:14px;margin-bottom:25px}
+footer{background:var(--deep);color:white;padding:65px 0 25px}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:50px;padding-bottom:45px}
+.footer-brand{font-family:"Playfair Display",serif;font-size:30px;margin-bottom:15px}
+footer p,footer a{color:#c5cec5;font-size:12px;line-height:2}
+footer h4{color:#d2b98e;font-size:11px;letter-spacing:2px;text-transform:uppercase;margin-bottom:15px}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.15);padding-top:22px;display:flex;justify-content:space-between;gap:15px;color:#aab6aa;font-size:11px}
+@media(max-width:900px){.hero{grid-template-columns:1fr 1fr}.hero-copy{padding:60px 8%}.menu-grid{grid-template-columns:repeat(2,1fr)}.ritual-copy{padding:65px 9%}}
+@media(max-width:650px){.nav{min-height:70px}.nav-links{display:none}.logo{font-size:23px}.nav .button{padding:11px 14px;font-size:10px}
+.hero{display:flex;flex-direction:column}.hero-copy{padding:75px 7%}.hero-image{min-height:430px}
+.intro,.values{padding:75px 0}.menu-section{padding:75px 0}.menu-grid{gap:12px}.menu-card img{height:165px}
+.menu-info{padding:15px 12px}.menu-info h3{font-size:18px}.menu-info p{font-size:11px}
+.ritual{grid-template-columns:1fr}.ritual-image{min-height:350px}.ritual-copy{padding:65px 8%}
+.values-grid{grid-template-columns:1fr;gap:40px}.footer-grid{grid-template-columns:1fr 1fr;gap:30px}
+.footer-grid>div:first-child{grid-column:1/-1}.footer-bottom{flex-direction:column}}
+</style>
+</head>
+<body>
+<div class="announcement">Authentic Karnataka Comfort Food · Served Fresh Every Time</div>
+<header><div class="container nav">
+<a href="#" class="logo">MYSORE CAFE<small>THE KARNATAKA TABLE</small></a>
+<nav class="nav-links"><a href="#story">Our Story</a><a href="#menu">The Menu</a><a href="#ritual">Benne Ritual</a><a href="#visit">Visit Us</a></nav>
+<a href="#menu" class="button">Explore Menu</a>
+</div></header>
+<main>
+<section class="hero">
+<div class="hero-copy"><div class="eyebrow">A little taste of Karnataka</div>
+<h1>Tradition,<br>served <em>fresh.</em></h1>
+<p>From the unmistakable aroma of benne dosa to the comfort of freshly brewed filter coffee, discover the warmth and flavours of Karnataka.</p>
+<div class="hero-buttons"><a href="#menu" class="button">Discover Our Menu</a><a href="#story" class="text-link">Our Philosophy ↗</a></div></div>
+<div class="hero-image"><img src="https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?auto=format&fit=crop&w=1400&q=85" alt="Traditional dosa"><div class="hero-note">Made with tradition. Served with love.</div></div>
+</section>
+<section class="intro container" id="story"><div class="eyebrow">The Mysore Cafe Philosophy</div><h2>Rooted in tradition.<br>Made for today.</h2><div class="divider"></div>
+<p>We believe the best food doesn't need to be complicated. It needs honest ingredients, thoughtful preparation and recipes that carry generations of flavour. Mysore Cafe celebrates the distinctive food culture of Karnataka, one plate at a time.</p></section>
+<section class="menu-section" id="menu"><div class="container">
+<div class="section-heading"><div class="eyebrow">A taste worth remembering</div><h2>Our Signature Menu</h2><p>A thoughtfully curated selection of Karnataka favourites.</p></div>
+<div class="menu-grid">
+<article class="menu-card"><div class="menu-image"><img src="https://images.unsplash.com/photo-1668236543090-82eba5ee5976?auto=format&fit=crop&w=800&q=85" alt="Benne dosa" loading="lazy"></div><div class="menu-info"><h3>Benne Dosa</h3><p>Golden, crisp and generously finished with rich butter.</p></div></article>
+<article class="menu-card"><div class="menu-image"><img src="https://images.unsplash.com/photo-1626132647523-66f5bf380027?auto=format&fit=crop&w=800&q=85" alt="Idli" loading="lazy"></div><div class="menu-info"><h3>Ghee Roast Idli</h3><p>Soft idlis with a delicious ghee-roasted finish.</p></div></article>
+<article class="menu-card"><div class="menu-image"><img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=800&q=85" alt="Indian savoury snacks" loading="lazy"></div><div class="menu-info"><h3>Kuzhi Paniyaram</h3><p>Golden bites, crisp outside and soft within.</p></div></article>
+<article class="menu-card"><div class="menu-image"><img src="https://images.unsplash.com/photo-1570968915860-54d5c301fa9f?auto=format&fit=crop&w=800&q=85" alt="Filter coffee" loading="lazy"></div><div class="menu-info"><h3>Filter Coffee</h3><p>Strong, aromatic and brewed for the perfect pause.</p></div></article>
+</div></div></section>
+<section class="ritual" id="ritual"><div class="ritual-image"><img src="https://images.unsplash.com/photo-1589301760014-d929f3979dbc?auto=format&fit=crop&w=1200&q=85" alt="Traditional Indian food" loading="lazy"></div>
+<div class="ritual-copy"><div class="eyebrow">An experience of its own</div><h2>The Benne<br>Ritual.</h2><p>More than a dosa, it's a celebration of Karnataka's food heritage. A perfectly crisp benne dosa, traditional accompaniments, a touch of desi ghee and the unmistakable comfort of filter coffee.</p><a href="#menu" class="button">Explore the Experience</a></div></section>
+<section class="values"><div class="container"><div class="section-heading"><div class="eyebrow">What makes us different</div><h2>Simple things. Done right.</h2></div>
+<div class="values-grid">
+<div class="value"><div class="value-icon">✳</div><h3>Authentic Recipes</h3><p>Inspired by Karnataka's distinctive culinary traditions and familiar regional flavours.</p></div>
+<div class="value"><div class="value-icon">◈</div><h3>Freshly Prepared</h3><p>Every order is prepared with care, attention and a commitment to freshness.</p></div>
+<div class="value"><div class="value-icon">❋</div><h3>Thoughtful Simplicity</h3><p>A focused menu, quality ingredients and food that lets its flavours speak for themselves.</p></div>
+</div></div></section>
+<section class="visit" id="visit"><div class="container"><div class="eyebrow">Your table is waiting</div><h2>Come hungry. Leave happy.</h2><p>Experience the warmth of Karnataka, one delicious bite at a time.</p><a href="#menu" class="button">Explore Our Menu</a></div></section>
+</main>
+<footer><div class="container"><div class="footer-grid">
+<div><div class="footer-brand">Mysore Cafe</div><p>Authentic Karnataka comfort food,<br>served fresh every time.</p></div>
+<div><h4>Explore</h4><p><a href="#story">Our Story</a></p><p><a href="#menu">The Menu</a></p><p><a href="#ritual">Benne Ritual</a></p></div>
+<div><h4>Connect</h4><p><a href="#visit">Visit Us</a></p><p><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram ↗</a></p></div>
+</div><div class="footer-bottom"><span>© 2026 Mysore Cafe. All rights reserved.</span><span>Rooted in Karnataka. Made with love.</span></div></div></footer>
+</body>
+</html>
